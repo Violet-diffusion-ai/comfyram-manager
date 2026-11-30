@@ -8,7 +8,7 @@ ComfyUI without being told where it is.
 
 Windows only. Electron front end, PowerShell underneath.
 
-[**Download the latest release**](https://github.com/Violinet-tech/comfyram-manager/releases/latest) · MIT licensed · Windows 10 and 11
+[**Download the latest release**](https://github.com/Violet-diffusion-ai/comfyram-manager/releases/latest) · MIT licensed · Windows 10 and 11
 
 ![The ComfyRAM Manager panel](docs/comfyram-panel.webp)
 
@@ -17,7 +17,7 @@ Windows only. Electron front end, PowerShell underneath.
 ## Quick guide
 
 **Install** — grab the latest `ComfyRAM Manager Setup <version>.exe` from
-[Releases](https://github.com/Violinet-tech/comfyram-manager/releases) and
+[Releases](https://github.com/Violet-diffusion-ai/comfyram-manager/releases) and
 run it. Nothing to configure; it finds ComfyUI by scanning for its port.
 
 **The window** is 460×780 and does not resize. It polls every 4 seconds and

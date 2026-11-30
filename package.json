@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Violinet-tech/comfyram-manager.git"
+    "url": "https://github.com/Violet-diffusion-ai/comfyram-manager.git"
   },
   "scripts": {
     "start": "electron .",

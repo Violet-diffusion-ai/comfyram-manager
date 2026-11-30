@@ -6,7 +6,7 @@ a key. It works on Windows.
 ## 1. Install
 
 1. Download `ComfyRAM Manager Setup 1.1.0.exe` from
-   [Releases](https://github.com/Violinet-tech/comfyram-manager/releases).
+   [Releases](https://github.com/Violet-diffusion-ai/comfyram-manager/releases).
 2. Run it and open **ComfyRAM Manager**.
 
 The window is 460 by 780 and does not resize.
