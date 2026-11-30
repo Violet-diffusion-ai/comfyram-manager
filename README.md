@@ -10,6 +10,8 @@ Windows only. Electron front end, PowerShell underneath.
 
 ![The ComfyRAM Manager panel](docs/comfyram-panel.webp)
 
+![The panel inside ComfyUI](docs/img/panel.png)
+
 ## Quick guide
 
 **Install** — grab the latest `ComfyRAM Manager Setup <version>.exe` from
