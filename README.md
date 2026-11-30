@@ -1,5 +1,7 @@
 # ComfyRAM Manager
 
+![ComfyRAM Manager](docs/img/comfyram-manager-hero.png)
+
 A small cybernoir control panel for the memory ComfyUI is holding. It watches
 VRAM and system RAM, frees them on demand or on its own, and finds your running
 ComfyUI without being told where it is.
